@@ -19,6 +19,16 @@ I will be merciless on the pull requests, but always for a reason, so don't take
 
 Note that if you only participate to grind Github exposure (e.g. typos in the documentation), I will not go along with it, nor you.
 
+## Workflow for adding/updating features
+
+- Code of the feature
+- JSDoc of the feature
+- Meaningful testing at max coverage
+- CSS updates in `projects/nuidity/schematics/common_files`
+- Configuration updates in `projects/nuidity/schematics/common_files/configs/nuidity.config.module.ts`
+- `README` file in the corresponding entrypoint
+- [Wiki update on the `Home` page](https://github.com/MGX-CODING/nuidity/wiki/Home/_edit)
+
 # Supporting our work
 
 The library is open-sourced and free of use, forever.  
