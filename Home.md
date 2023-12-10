@@ -13,3 +13,7 @@ This pages serves as a summary of everything you can reach doc-wise.
 - [I want something implemented](https://github.com/MGX-CODING/nuidity/issues/new/choose)
 - [Some documentation is missing](https://github.com/MGX-CODING/nuidity/issues/new/choose)
 - [What are you working on currently ?](https://github.com/users/MGX-CODING/projects/1/views/1)
+
+## Features
+
+- [Buttons](https://github.com/MGX-CODING/nuidity/blob/develop/projects/nuidity/buttons/README.md)
