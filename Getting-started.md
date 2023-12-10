@@ -1,5 +1,4 @@
-# About the library and its team
-
+# About
 **N-ui-dity** is a library made for **Angular v17+**, that aims to provide **advanced features without any styling**.  
 In other words, we do the heavy lifting, and you put make-up on it !
 
