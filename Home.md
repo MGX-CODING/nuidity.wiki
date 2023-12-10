@@ -2,7 +2,8 @@ This is the wiki for using N-ui-dity library.
 
 You can find any information you need here.
 
-This pages serves as a summary of everything you can reach doc-wise.
+This pages serves as a summary of everything you can reach doc-wise.  
+*(That is, what is not in the sidebar on this page)*
 
 ## About the library
 
