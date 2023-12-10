@@ -45,9 +45,3 @@ The library will probably not be used yet, so I don't see the point of writing t
 In the wiki, there is a `CHANGELOG` page that will contain all new CSS classes that are added to the library, along with the configurations for the corresponding features. 
 
 You are required (for now) to add them by hand to your custom themes. Thank you for your cooperation on that matter !
-
-## Semantic versioning
-
-- `0.0.1` → You have nothing to worry about (bugs have been fixed)
-- `0.1.0` → Look at the changelog (new features have dropped)
-- `0.1.0` → Look at the changelog, update your code (breaking changes have been introduced)
