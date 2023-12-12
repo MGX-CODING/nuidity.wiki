@@ -40,6 +40,12 @@ Try keeping your classes in the dedicated file, and trying keeping them whole, f
 
 ```
 
+# Multiple themes per application
+
+If you want to add multiple themes to an application, simply rename the `theming` folder and re-run the `add` shcematic (or just copy/paste the folder).
+
+Keep in mind, you have to also update the `stylePreprocessorOptions` of your projects, and use the theme you want in your `styles.scss`
+
 # SCSS partials
 
 [What is a partial ?](https://sass-lang.com/guide/#partials)
