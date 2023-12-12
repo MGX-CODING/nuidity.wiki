@@ -67,9 +67,7 @@ If the `update` schematic is not implemented, or did not work, refer to the `Cha
 [What is CSS specificity ?](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)
 
 By default, the library is shipped with the less amount of CSS that it needs.  
-It's mostly `display: block;` on custom HTML elements. 
-
-The overall specificity of the `core` mixin is `0-0-1`, and can rarely go up to `0-1-0`.
+It's mostly `display: block;` on custom HTML elements, which is a `0-0-1` specificity. 
 
 When you install the custom theme, the specificity ranges from `0-0-1` to `0-3-1`. Keep that in mind if you need to override some styles.  
 *(Avoid using `!important`, we've evolved from monkeys a long time ago)*
