@@ -27,7 +27,7 @@ Note that if you only participate to grind Github exposure (e.g. typos in the do
 - CSS updates in `projects/nuidity/schematics/common_files`
 - Configuration updates in `projects/nuidity/schematics/common_files/configs/nuidity.config.module.ts`
 - `README` file in the corresponding entrypoint
-- [Wiki update on the `Home` page](https://github.com/MGX-CODING/nuidity/wiki/Home/_edit)
+- Main `README` update to add the feature, if required
 
 # Supporting our work
 
